@@ -1,28 +1,73 @@
-# Nguồn LaTeX báo cáo tổng kết ĐH2025-TN07-05
+# SyCAT
 
-## Biên dịch trên Overleaf
+Code, results and dataset splits for SyCAT (Symmetric Cross-Attention
+Transformer) and the leakage-free evaluation protocol it is evaluated under.
+HSTrans appears only as the baseline.
 
-1. Tạo dự án mới bằng **New Project → Upload Project** và tải tệp ZIP lên.
-2. Chọn tệp cần biên dịch làm **Main document**:
-   - `main.tex`: báo cáo tổng kết;
-   - `Ban_giai_trinh_chinh_sua_Hoi_dong.tex`: bản giải trình, tiếp thu và chỉnh sửa;
-   - `Bao_cao_tom_tat_DH2025-TN07-05.tex`: báo cáo tóm tắt.
-3. Chọn compiler **pdfLaTeX**.
-4. Chọn phiên bản TeX Live mới nhất mà dự án Overleaf cung cấp.
-5. Nếu mục lục hoặc trích dẫn chưa cập nhật ở lần đầu, chọn **Recompile from scratch**.
+Nothing from the upstream HSTrans repository is redistributed here: it carries no
+licence file, so `scripts/setup_upstream.sh` fetches its code and the benchmark
+data at commit `9a1ff76`.
 
-Cả ba tài liệu đều là nguồn LaTeX độc lập và có thể chỉnh sửa, biên dịch riêng trong cùng một dự án Overleaf.
+## 1. Code
 
-## Cấu trúc
+```
+src/run_sycat.py        SyCAT. --cross-impl clean is the paper's version
+src/run_hstrans.py        baseline, run under the same protocol
+src/common.py             data, folds, substructure selection, training, metrics
+src/chay_seed2.py         both models at the second seed
+src/gop_seed.py           pools seeds, checks the protocols match, paired tests
+src/calibrate_overlap.py  the three readings of Overlap@N%
+src/export_splits.py      writes the train / validation / test split of every fold
+analysis/                 regenerates every table and figure
+```
 
-- `main.tex`: tệp chính của báo cáo tổng kết.
-- `Ban_giai_trinh_chinh_sua_Hoi_dong.tex`: bản giải trình và bảng đối chiếu chỉnh sửa theo ý kiến Hội đồng.
-- `Bao_cao_tom_tat_DH2025-TN07-05.tex`: nguồn báo cáo tóm tắt.
-- `chapters/`: nội dung các chương và phần đầu/cuối báo cáo.
-- `assets/`: các hình được sử dụng trong báo cáo.
-- `mybib_new.bib`: cơ sở dữ liệu tài liệu tham khảo.
-- `bia-ngoai.tex`, `bia-trong.tex`: hai trang bìa.
+```bash
+pip install -r requirements.txt
+bash scripts/setup_upstream.sh
+cd src
+python run_sycat.py --seed 1 --folds 5 --eval-dropout off --out runs/sycat_s1
+python run_hstrans.py --seed 1 --folds 5 --eval-dropout off --out runs/hstrans_s1
+python chay_seed2.py && python gop_seed.py
+```
 
-Gói không chứa tệp trung gian sinh bởi LaTeX, PDF minh chứng, ghi chú rà soát hoặc đường dẫn phụ thuộc máy tính cục bộ.
+Do not run the two models concurrently against a shared substructure cache, and
+never combine `--resume` with `--clean`.
 
-Bản nguồn hiện tại đã được kiểm tra bằng pdfLaTeX và tạo báo cáo 91 trang A4.
+## 2. Results
+
+`predictions/` holds ten runs, five SyCAT and five baseline: the per-pair
+predictions of every fold, the per-fold metrics and the recorded protocol.
+`logs/` holds the training logs, `PREDICTION.md` the hypothesis and thresholds
+written before the leakage run completed, and `analysis/so_lieu_tat_ca.csv` the
+per-fold table every reported number comes from.
+
+| Paper | File the script writes | Script |
+|---|---|---|
+| Figure 2 | `Fig5_leakage_effect` | `ve_hinh.py` |
+| Figure 3 | `Fig7_calibration` | `ve_hieu_chuan.py` |
+| Figure 4 | `Fig3_three_readings` | `ve_hinh.py` |
+| Figure 5 | `Fig4_paired_difference` | `ve_hinh.py` |
+
+```bash
+cd analysis && python gom_so_lieu.py .. && python solieu_moi.py
+python ve_hinh.py && python ve_hieu_chuan.py
+```
+
+## 3. Dataset splits
+
+`dataset/seed<N>/fold<k>_{train,val,test}.csv`, rows of `Drug_id, SE_id, Label`.
+Each seed covers 74,142 pairs, the 37,071 annotated pairs plus an equal number
+sampled and labelled 0, in five label-stratified folds over pairs. The
+early-stopping runs hold out 10% of each training portion as validation.
+
+`export_splits.py` calls the same functions the training runs call, so the split
+released here cannot drift from the split that was run.
+
+```bash
+python src/export_splits.py --seed 1
+python src/export_splits.py --seed 2
+python src/export_splits.py --seed 1 --verify predictions/hstrans_20261111_080547
+```
+
+The last line checks the exported test folds against the saved predictions and
+prints `PASS` only if all five match.
