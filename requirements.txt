@@ -1,0 +1,18 @@
+# SyCAT - packages required to reproduce every experiment in the paper.
+# These are the exact versions that produced all reported results
+# (Python 3.11.15, Windows 10, NVIDIA GeForce RTX 3060, CUDA 12.1, cuDNN 9.1.0).
+
+# --- core: training and evaluation pipeline ---
+torch==2.5.1            # build for CUDA 12.1
+numpy==2.4.6
+scipy==1.17.1
+pandas==2.3.3
+scikit-learn==1.6.1
+
+# --- required by the upstream HSTrans code pinned by this repository ---
+rdkit==2026.3.3
+subword-nmt==0.3.8
+networkx==3.6.1
+
+# --- figures and analysis ---
+matplotlib==3.11.0

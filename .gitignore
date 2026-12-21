@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.idea/
+
+# upstream code and data, fetched by scripts/setup_upstream.sh
+src/Net.py
+src/Encoder.py
+src/smiles2vector.py
+src/data/
+
+# per-fold substructure caches and run outputs
+runs/
+sub_shared/
+*.npy
+*.pt
+*.ckpt
+log.txt
+
+# ... but the released predictions are part of this repository
+!predictions/
+!predictions/**/*.npy

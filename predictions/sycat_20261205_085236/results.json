@@ -1,0 +1,160 @@
+{
+  "model": "sycat",
+  "timestamp": "20261206_112218",
+  "args": {
+    "folds": 5,
+    "seed": 2,
+    "epochs": 100,
+    "lr": 0.0001,
+    "wd": 0.01,
+    "batch_size": 128,
+    "num_workers": 0,
+    "loss_reduction": "sum",
+    "val_frac": 0.0,
+    "select": "last",
+    "select_metric": "loss",
+    "patience": 0,
+    "out": "runs_native_s2",
+    "leaky_sub": false,
+    "clean": false,
+    "ckpt_every": 10,
+    "resume": "runs_native_s2\\sycat_20261205_085236",
+    "cuda": "cuda:0",
+    "log_every": 10,
+    "cross_impl": "native",
+    "cross_layers": 1,
+    "share_cross_weights": false,
+    "eval_dropout": "off",
+    "model_from": "",
+    "model_class": "SyCAT"
+  },
+  "folds": [
+    {
+      "RMSE": 1.454877190438774,
+      "MAE": 0.9486610964302348,
+      "SCC": 0.4993165697537918,
+      "n_pos": 7415,
+      "overlap@10_paper": 0.40997977073499664,
+      "precision@10_global": 0.899527983816588,
+      "best_epoch": 100,
+      "n_params": 12921887
+    },
+    {
+      "RMSE": 1.5717127608508081,
+      "MAE": 1.0268701637198427,
+      "SCC": 0.5075822219796458,
+      "n_pos": 7414,
+      "overlap@10_paper": 0.41807147673634526,
+      "precision@10_global": 0.9251517194875253,
+      "best_epoch": 100,
+      "n_params": 12921887
+    },
+    {
+      "RMSE": 1.4611704635456,
+      "MAE": 0.9323151374782433,
+      "SCC": 0.4913037331658103,
+      "n_pos": 7414,
+      "overlap@10_paper": 0.406608226567768,
+      "precision@10_global": 0.9008766014834795,
+      "best_epoch": 100,
+      "n_params": 12921887
+    },
+    {
+      "RMSE": 1.485492945042134,
+      "MAE": 0.9796918130806105,
+      "SCC": 0.4962405504486497,
+      "n_pos": 7414,
+      "overlap@10_paper": 0.3904248145650708,
+      "precision@10_global": 0.8981793661496965,
+      "best_epoch": 100,
+      "n_params": 12921887
+    },
+    {
+      "RMSE": 1.4114577931961667,
+      "MAE": 0.9128797795801414,
+      "SCC": 0.5289361500231492,
+      "n_pos": 7414,
+      "overlap@10_paper": 0.41537424140256235,
+      "precision@10_global": 0.9150370869858395,
+      "best_epoch": 100,
+      "n_params": 12921887
+    }
+  ],
+  "summary": {
+    "RMSE": {
+      "mean": 1.4769422306146966,
+      "std": 0.05932620478532565,
+      "folds": [
+        1.4549,
+        1.5717,
+        1.4612,
+        1.4855,
+        1.4115
+      ]
+    },
+    "MAE": {
+      "mean": 0.9600835980578145,
+      "std": 0.04465055675625159,
+      "folds": [
+        0.9487,
+        1.0269,
+        0.9323,
+        0.9797,
+        0.9129
+      ]
+    },
+    "SCC": {
+      "mean": 0.5046758450742094,
+      "std": 0.0147961044468028,
+      "folds": [
+        0.4993,
+        0.5076,
+        0.4913,
+        0.4962,
+        0.5289
+      ]
+    },
+    "overlap@10_paper": {
+      "mean": 0.4080917060013486,
+      "std": 0.010845686913268288,
+      "folds": [
+        0.41,
+        0.4181,
+        0.4066,
+        0.3904,
+        0.4154
+      ]
+    },
+    "precision@10_global": {
+      "mean": 0.9077545515846257,
+      "std": 0.011857102975230346,
+      "folds": [
+        0.8995,
+        0.9252,
+        0.9009,
+        0.8982,
+        0.915
+      ]
+    },
+    "overlap_per_drug@1": {
+      "value": 0.0686335403726708,
+      "drugs_used": 644,
+      "drugs_skipped": 106
+    },
+    "overlap_per_drug@5": {
+      "value": 0.13234848175747016,
+      "drugs_used": 644,
+      "drugs_skipped": 106
+    },
+    "overlap_per_drug@10": {
+      "value": 0.21398070122782975,
+      "drugs_used": 644,
+      "drugs_skipped": 106
+    },
+    "overlap_per_drug@20": {
+      "value": 0.32901780479524667,
+      "drugs_used": 644,
+      "drugs_skipped": 106
+    }
+  }
+}
