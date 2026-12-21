@@ -1,0 +1,39 @@
+{
+  "seed": 1,
+  "folds": 5,
+  "val_frac": 0.1,
+  "files": {
+    "seed1\\fold0_train.csv": "a52376d7873dd80223246cad4068acc4e379e78d901778d06b89cfa9406eaa09",
+    "seed1\\fold0_val.csv": "a4aa76302554a72a2e908efb5a2d00a05954e0cc713d1d447e1d7e790a7dd091",
+    "seed1\\fold0_test.csv": "be25b0611ed2afa637632aa6645b1862b6c27851a7d855eddeca8461b2b8df58",
+    "seed1\\fold1_train.csv": "17dbf771e8468f52249317eba839c8327fb179088024ca49745d29e5b7c225ee",
+    "seed1\\fold1_val.csv": "16d81b7e7b6a7d83bdad283ef2f00eb5c9e7cfad73d60615ade802afa8f07ec4",
+    "seed1\\fold1_test.csv": "6adbb56d25744830f9adbf959520d3ecb7654a2ff0ed10ef0d61457ffc6e0804",
+    "seed1\\fold2_train.csv": "ecf80c7dc4fadf4cf4b348dd00502cc88d8201f58cf150bf80978edf2b7c8df0",
+    "seed1\\fold2_val.csv": "f6c7a774c34b8c27062586e2e05894ebb57b3fc7268cfa64115489de69ccc7d6",
+    "seed1\\fold2_test.csv": "57351e3b41d448a09c58213e2648f73f763d50e2910ecb065493e8869b019d14",
+    "seed1\\fold3_train.csv": "7573b3b137089166263baec13d7ab0b2030f04fe8e4e5c4e065f8f2b3c17cbd6",
+    "seed1\\fold3_val.csv": "0fc14a3e6e951fb9ffd13d6821a08027e23b9dff3004076ac696752dc57c6b32",
+    "seed1\\fold3_test.csv": "8796f60dbda6f3d30b8ad4cbfaff42be0918a01638380fd15804c2170b7880a7",
+    "seed1\\fold4_train.csv": "ee1742b74b8f94607df1209367ea896a48f2ad6241272e977325dbb2fdf84a68",
+    "seed1\\fold4_val.csv": "7121223ad7c861b06732d4059bcd8d814dde32d58c529270740788b8b35c766b",
+    "seed1\\fold4_test.csv": "73569935dcfa742754a40400348754c4ead98f3710b5627c2b78ea47b2d906d9"
+  },
+  "counts": {
+    "seed1\\fold0_train.csv": 53382,
+    "seed1\\fold0_val.csv": 5931,
+    "seed1\\fold0_test.csv": 14829,
+    "seed1\\fold1_train.csv": 53382,
+    "seed1\\fold1_val.csv": 5931,
+    "seed1\\fold1_test.csv": 14829,
+    "seed1\\fold2_train.csv": 53383,
+    "seed1\\fold2_val.csv": 5931,
+    "seed1\\fold2_test.csv": 14828,
+    "seed1\\fold3_train.csv": 53383,
+    "seed1\\fold3_val.csv": 5931,
+    "seed1\\fold3_test.csv": 14828,
+    "seed1\\fold4_train.csv": 53383,
+    "seed1\\fold4_val.csv": 5931,
+    "seed1\\fold4_test.csv": 14828
+  }
+}
