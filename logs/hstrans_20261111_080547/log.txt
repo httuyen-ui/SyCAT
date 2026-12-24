@@ -1,0 +1,189 @@
+==============================================================================
+HSTRANS | 20261111_080547
+Kien truc: Net.py -> class Trans, KHONG sua mot dong nao
+eval_dropout=off   (da sua, eval tat dropout)
+folds=5 seed=1 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=last select_metric=loss val_frac=0.0 patience=0
+device=cuda:0 | ket qua -> runs\hstrans_20261111_080547
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+--- hstrans | fold 0 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 0: nguong p95 = 3.1063 | 887/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [identify_sub] fold 0: CANH BAO — 1 tac dung phu KHONG co substructure nao vuot nguong (ca hang la padding)
+  [hstrans] fold 0: 12,534,175 tham so
+    ep  10/100 loss     179.86
+    ep  20/100 loss     103.92
+    ep  30/100 loss      65.63
+    ep  40/100 loss      46.98
+    ep  50/100 loss      36.78
+    ep  60/100 loss      31.29
+    ep  70/100 loss      28.44
+    ep  80/100 loss      24.47
+    ep  90/100 loss      23.25
+    ep 100/100 loss      21.82
+  [hstrans] fold 0: dung epoch cuoi
+  [hstrans] fold 0 TEST: RMSE 1.5551 | MAE 0.9962 | SCC 0.4952 | Overlap@10%(bai) 0.4403
+
+--- hstrans | fold 1 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 1: nguong p95 = 3.0960 | 876/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [hstrans] fold 1: 12,534,175 tham so
+    ep  10/100 loss     183.10
+    ep  20/100 loss     109.06
+    ep  30/100 loss      66.32
+    ep  40/100 loss      46.99
+    ep  50/100 loss      38.31
+    ep  60/100 loss      32.26
+    ep  70/100 loss      28.60
+    ep  80/100 loss      24.98
+    ep  90/100 loss      22.55
+    ep 100/100 loss      22.02
+  [hstrans] fold 1: dung epoch cuoi
+  [hstrans] fold 1 TEST: RMSE 1.5554 | MAE 0.9902 | SCC 0.4928 | Overlap@10%(bai) 0.4127
+
+--- hstrans | fold 2 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 2: nguong p95 = 3.0944 | 876/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [identify_sub] fold 2: CANH BAO — 1 tac dung phu KHONG co substructure nao vuot nguong (ca hang la padding)
+  [hstrans] fold 2: 12,534,175 tham so
+    ep  10/100 loss     184.68
+    ep  20/100 loss     110.12
+    ep  30/100 loss      67.44
+    ep  40/100 loss      48.83
+    ep  50/100 loss      37.95
+    ep  60/100 loss      32.38
+    ep  70/100 loss      28.97
+    ep  80/100 loss      25.46
+    ep  90/100 loss      23.69
+    ep 100/100 loss      21.11
+  [hstrans] fold 2: dung epoch cuoi
+  [hstrans] fold 2 TEST: RMSE 1.4579 | MAE 0.9191 | SCC 0.5249 | Overlap@10%(bai) 0.4248
+
+--- hstrans | fold 3 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 3: nguong p95 = 3.0875 | 883/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [hstrans] fold 3: 12,534,175 tham so
+    ep  10/100 loss     189.89
+    ep  20/100 loss     118.75
+    ep  30/100 loss      71.90
+    ep  40/100 loss      51.54
+    ep  50/100 loss      40.24
+    ep  60/100 loss      33.81
+    ep  70/100 loss      29.87
+    ep  80/100 loss      26.28
+    ep  90/100 loss      23.32
+    ep 100/100 loss      21.03
+  [hstrans] fold 3: dung epoch cuoi
+  [hstrans] fold 3 TEST: RMSE 1.5097 | MAE 0.9536 | SCC 0.5162 | Overlap@10%(bai) 0.4248
+
+--- hstrans | fold 4 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 4: nguong p95 = 3.0980 | 878/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [hstrans] fold 4: 12,534,175 tham so
+    ep  10/100 loss     188.08
+    ep  20/100 loss     116.72
+==============================================================================
+HSTRANS | 20261111_170847
+Kien truc: Net.py -> class Trans, KHONG sua mot dong nao
+eval_dropout=off   (da sua, eval tat dropout)
+folds=5 seed=1 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=last select_metric=loss val_frac=0.0 patience=0
+device=cuda:0 | ket qua -> runs\hstrans_20261111_080547
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+--- hstrans | fold 0 ---
+  train 59,313 | val 0 | test 14,829
+  [hstrans] fold 0: DA CHAY XONG tu truoc, dung lai ket qua (RMSE 1.5551 | MAE 0.9962 | SCC 0.4952)
+
+--- hstrans | fold 1 ---
+  train 59,313 | val 0 | test 14,829
+  [hstrans] fold 1: DA CHAY XONG tu truoc, dung lai ket qua (RMSE 1.5554 | MAE 0.9902 | SCC 0.4928)
+
+--- hstrans | fold 2 ---
+  train 59,314 | val 0 | test 14,828
+  [hstrans] fold 2: DA CHAY XONG tu truoc, dung lai ket qua (RMSE 1.4579 | MAE 0.9191 | SCC 0.5249)
+
+--- hstrans | fold 3 ---
+  train 59,314 | val 0 | test 14,828
+  [hstrans] fold 3: DA CHAY XONG tu truoc, dung lai ket qua (RMSE 1.5097 | MAE 0.9536 | SCC 0.5162)
+
+--- hstrans | fold 4 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 4: dung lai file da co trong runs\sub_shared
+  [hstrans] fold 4: 12,534,175 tham so
+    ep  10/100 loss     188.08
+    ep  20/100 loss     116.72
+    ep  30/100 loss      70.88
+==============================================================================
+HSTRANS | 20261111_182406
+Kien truc: Net.py -> class Trans, KHONG sua mot dong nao
+eval_dropout=off   (da sua, eval tat dropout)
+folds=5 seed=1 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=last select_metric=loss val_frac=0.0 patience=0
+device=cuda:0 | ket qua -> runs\hstrans_20261111_080547
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+--- hstrans | fold 0 ---
+  train 59,313 | val 0 | test 14,829
+  [hstrans] fold 0: DA CHAY XONG tu truoc, dung lai ket qua (RMSE 1.5551 | MAE 0.9962 | SCC 0.4952)
+
+--- hstrans | fold 1 ---
+  train 59,313 | val 0 | test 14,829
+  [hstrans] fold 1: DA CHAY XONG tu truoc, dung lai ket qua (RMSE 1.5554 | MAE 0.9902 | SCC 0.4928)
+
+--- hstrans | fold 2 ---
+  train 59,314 | val 0 | test 14,828
+  [hstrans] fold 2: DA CHAY XONG tu truoc, dung lai ket qua (RMSE 1.4579 | MAE 0.9191 | SCC 0.5249)
+
+--- hstrans | fold 3 ---
+  train 59,314 | val 0 | test 14,828
+  [hstrans] fold 3: DA CHAY XONG tu truoc, dung lai ket qua (RMSE 1.5097 | MAE 0.9536 | SCC 0.5162)
+
+--- hstrans | fold 4 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 4: dung lai file da co trong runs\sub_shared
+  [hstrans] fold 4: 12,534,175 tham so
+    ep  10/100 loss     188.08
+    ep  20/100 loss     116.72
+    ep  30/100 loss      70.88
+    ep  40/100 loss      49.28
+    ep  50/100 loss      39.17
+    ep  60/100 loss      34.05
+    ep  70/100 loss      29.44
+    ep  80/100 loss      25.26
+    ep  90/100 loss      23.12
+    ep 100/100 loss      20.65
+  [hstrans] fold 4: dung epoch cuoi
+  [hstrans] fold 4 TEST: RMSE 1.4346 | MAE 0.9094 | SCC 0.5304 | Overlap@10%(bai) 0.4039
+
+==============================================================================
+TONG HOP HSTRANS — 5 fold
+==============================================================================
+  RMSE                     1.5025 +/- 0.0553   tung fold: [1.5551, 1.5554, 1.4579, 1.5097, 1.4346]
+  MAE                      0.9537 +/- 0.0397   tung fold: [0.9962, 0.9902, 0.9191, 0.9536, 0.9094]
+  SCC                      0.5119 +/- 0.0171   tung fold: [0.4952, 0.4928, 0.5249, 0.5162, 0.5304]
+  Overlap@10% (cong thuc 20) 0.4213 +/- 0.0138   <- SO SANH DUOC voi Table 1 cua HSTrans (ho ghi 0.436)
+  Overlap@10% per-drug       0.2431              <- cach bai CATrans dang MO TA (khac bai HSTrans)
+  Prec@10% global (utils.py) 0.9138 +/- 0.0087   <- doc sat loi van cong thuc 20; tren tap 50/50 thi vo nghia
+  so thuoc dung cho per-drug: 644 (bo 106 thuoc co duoi 10 cap)
+
+Da ghi runs\hstrans_20261111_080547/results.json
+        runs\hstrans_20261111_080547/hstrans_fold<k>_{labels,preds,drug_ids,se_ids}.npy
+
+Chay xong CA HAI model roi thi:  python compare.py

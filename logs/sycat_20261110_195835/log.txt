@@ -1,0 +1,126 @@
+==============================================================================
+CATRANS | 20261110_195835
+Kien truc: dung theo bai, cross_impl=clean
+Ngoai cross-attention, moi thanh phan lay nguyen tu Net.py: Embeddings, Encoder_MultipleLayers, Conv2d(1,3,3), decoder 6912->512->64->32->1
+eval_dropout=off  share_cross_weights=False
+folds=5 seed=1 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=val select_metric=loss val_frac=0.1 patience=25
+device=cuda:0 | ket qua -> runs\catrans_20261110_195835
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+--- catrans | fold 0 ---
+  train 53,382 | val 5,931 | test 14,829
+  [identify_sub] fold 0: dung lai file da co trong runs\sub_shared
+  [catrans] fold 0: 12,756,575 tham so
+    ep   1/100 loss     306.02 | val MSE 2.1944 | val RMSE+ 1.2088 MAE+ 0.9187 SCC 0.3849  *
+    ep   2/100 loss     247.26 | val MSE 1.9573 | val RMSE+ 1.2487 MAE+ 0.9287 SCC 0.4221  *
+    ep   3/100 loss     234.64 | val MSE 1.7645 | val RMSE+ 1.2841 MAE+ 0.9444 SCC 0.4280  *
+    ep   5/100 loss     223.09 | val MSE 1.7476 | val RMSE+ 1.2710 MAE+ 0.9209 SCC 0.4401  *
+    ep   6/100 loss     218.50 | val MSE 1.7366 | val RMSE+ 1.5315 MAE+ 1.1866 SCC 0.4197  *
+    ep   8/100 loss     211.36 | val MSE 1.6280 | val RMSE+ 1.3004 MAE+ 0.9427 SCC 0.4612  *
+    ep  10/100 loss     206.32 | val MSE 1.7654 | val RMSE+ 1.5200 MAE+ 1.1775 SCC 0.4743
+    ep  11/100 loss     201.38 | val MSE 1.6081 | val RMSE+ 1.2797 MAE+ 0.9062 SCC 0.4516  *
+    ep  18/100 loss     172.82 | val MSE 1.5741 | val RMSE+ 1.2374 MAE+ 0.8724 SCC 0.4914  *
+    ep  20/100 loss     161.86 | val MSE 1.6265 | val RMSE+ 1.2998 MAE+ 0.9024 SCC 0.4718
+    ep  30/100 loss     113.54 | val MSE 1.7360 | val RMSE+ 1.4502 MAE+ 1.0099 SCC 0.4871
+    ep  40/100 loss      74.27 | val MSE 1.7963 | val RMSE+ 1.4283 MAE+ 0.9591 SCC 0.5090
+    dung som o epoch 43 (tot nhat: epoch 18)
+  [catrans] fold 0: dung epoch 18 (loss = 1.5741)
+  [catrans] fold 0 TEST: RMSE 1.3116 | MAE 0.9238 | SCC 0.4477 | Overlap@10%(bai) 0.3992
+
+--- catrans | fold 1 ---
+  train 53,382 | val 5,931 | test 14,829
+  [identify_sub] fold 1: dung lai file da co trong runs\sub_shared
+  [catrans] fold 1: 12,756,575 tham so
+    ep   1/100 loss     372.73 | val MSE 2.0394 | val RMSE+ 1.5146 MAE+ 1.1954 SCC 0.3472  *
+    ep   3/100 loss     237.30 | val MSE 1.8283 | val RMSE+ 1.2958 MAE+ 0.9595 SCC 0.3713  *
+    ep   4/100 loss     231.01 | val MSE 1.7800 | val RMSE+ 1.5421 MAE+ 1.1487 SCC 0.3621  *
+    ep   5/100 loss     228.42 | val MSE 1.7188 | val RMSE+ 1.5092 MAE+ 1.1360 SCC 0.3206  *
+    ep   7/100 loss     214.56 | val MSE 1.6880 | val RMSE+ 1.3904 MAE+ 1.0523 SCC 0.3743  *
+    ep   8/100 loss     209.72 | val MSE 1.6801 | val RMSE+ 1.4600 MAE+ 1.0712 SCC 0.3557  *
+    ep  10/100 loss     202.25 | val MSE 1.6750 | val RMSE+ 1.4312 MAE+ 1.0577 SCC 0.3845  *
+    ep  13/100 loss     187.82 | val MSE 1.6395 | val RMSE+ 1.4529 MAE+ 1.0647 SCC 0.3755  *
+    ep  14/100 loss     184.13 | val MSE 1.6065 | val RMSE+ 1.4158 MAE+ 1.0414 SCC 0.3974  *
+    ep  20/100 loss     150.23 | val MSE 1.7023 | val RMSE+ 1.3590 MAE+ 0.9493 SCC 0.4599
+    ep  30/100 loss      92.23 | val MSE 1.8054 | val RMSE+ 1.4113 MAE+ 0.9637 SCC 0.4807
+    dung som o epoch 39 (tot nhat: epoch 14)
+  [catrans] fold 1: dung epoch 14 (loss = 1.6065)
+  [catrans] fold 1 TEST: RMSE 1.4507 | MAE 1.0679 | SCC 0.4033 | Overlap@10%(bai) 0.3871
+
+--- catrans | fold 2 ---
+  train 53,383 | val 5,931 | test 14,828
+  [identify_sub] fold 2: dung lai file da co trong runs\sub_shared
+  [catrans] fold 2: 12,756,575 tham so
+    ep   1/100 loss     334.12 | val MSE 2.0143 | val RMSE+ 1.5703 MAE+ 1.2322 SCC 0.3863  *
+    ep   2/100 loss     244.67 | val MSE 1.9210 | val RMSE+ 1.5989 MAE+ 1.2130 SCC 0.3777  *
+    ep   3/100 loss     229.99 | val MSE 1.8590 | val RMSE+ 1.3865 MAE+ 1.0220 SCC 0.3893  *
+    ep   5/100 loss     216.93 | val MSE 1.8023 | val RMSE+ 1.4294 MAE+ 1.0647 SCC 0.4093  *
+    ep   6/100 loss     213.42 | val MSE 1.7884 | val RMSE+ 1.4846 MAE+ 1.1037 SCC 0.4069  *
+    ep   9/100 loss     197.70 | val MSE 1.7476 | val RMSE+ 1.4794 MAE+ 1.0937 SCC 0.4366  *
+    ep  10/100 loss     192.79 | val MSE 1.7382 | val RMSE+ 1.3479 MAE+ 0.9611 SCC 0.4444  *
+    ep  13/100 loss     178.00 | val MSE 1.7044 | val RMSE+ 1.3824 MAE+ 0.9981 SCC 0.4645  *
+    ep  20/100 loss     135.55 | val MSE 1.8023 | val RMSE+ 1.5067 MAE+ 1.0795 SCC 0.4327
+    ep  30/100 loss      83.80 | val MSE 1.9436 | val RMSE+ 1.4830 MAE+ 1.0088 SCC 0.4621
+    dung som o epoch 38 (tot nhat: epoch 13)
+  [catrans] fold 2: dung epoch 13 (loss = 1.7044)
+  [catrans] fold 2 TEST: RMSE 1.3820 | MAE 0.9864 | SCC 0.4471 | Overlap@10%(bai) 0.3844
+
+--- catrans | fold 3 ---
+  train 53,383 | val 5,931 | test 14,828
+  [identify_sub] fold 3: dung lai file da co trong runs\sub_shared
+  [catrans] fold 3: 12,756,575 tham so
+    ep   1/100 loss     362.50 | val MSE 2.3039 | val RMSE+ 1.3661 MAE+ 1.0318 SCC 0.3648  *
+    ep   2/100 loss     249.58 | val MSE 1.9767 | val RMSE+ 1.6621 MAE+ 1.2914 SCC 0.2892  *
+    ep   3/100 loss     234.73 | val MSE 1.8679 | val RMSE+ 1.4820 MAE+ 1.1130 SCC 0.2983  *
+    ep   4/100 loss     224.41 | val MSE 1.8435 | val RMSE+ 1.4424 MAE+ 1.0773 SCC 0.3123  *
+    ep   5/100 loss     218.96 | val MSE 1.8207 | val RMSE+ 1.5170 MAE+ 1.1594 SCC 0.3394  *
+    ep   6/100 loss     214.66 | val MSE 1.8091 | val RMSE+ 1.4611 MAE+ 1.0786 SCC 0.3694  *
+    ep  10/100 loss     194.42 | val MSE 1.7726 | val RMSE+ 1.4510 MAE+ 1.0410 SCC 0.3740  *
+    ep  11/100 loss     190.27 | val MSE 1.7698 | val RMSE+ 1.3783 MAE+ 0.9817 SCC 0.3994  *
+    ep  12/100 loss     184.78 | val MSE 1.7525 | val RMSE+ 1.4589 MAE+ 1.0517 SCC 0.4342  *
+    ep  17/100 loss     155.32 | val MSE 1.7397 | val RMSE+ 1.4332 MAE+ 1.0140 SCC 0.4365  *
+    ep  20/100 loss     133.11 | val MSE 1.8254 | val RMSE+ 1.4237 MAE+ 0.9903 SCC 0.4387
+    ep  30/100 loss      80.55 | val MSE 1.8842 | val RMSE+ 1.4669 MAE+ 0.9880 SCC 0.4672
+    ep  40/100 loss      54.66 | val MSE 1.9288 | val RMSE+ 1.4565 MAE+ 0.9628 SCC 0.4885
+    dung som o epoch 42 (tot nhat: epoch 17)
+  [catrans] fold 3: dung epoch 17 (loss = 1.7397)
+  [catrans] fold 3 TEST: RMSE 1.4242 | MAE 1.0134 | SCC 0.4376 | Overlap@10%(bai) 0.4005
+
+--- catrans | fold 4 ---
+  train 53,383 | val 5,931 | test 14,828
+  [identify_sub] fold 4: dung lai file da co trong runs\sub_shared
+  [catrans] fold 4: 12,756,575 tham so
+    ep   1/100 loss     346.61 | val MSE 2.6041 | val RMSE+ 1.2561 MAE+ 0.9696 SCC 0.3658  *
+    ep   2/100 loss     250.45 | val MSE 1.8750 | val RMSE+ 1.5311 MAE+ 1.1444 SCC 0.3654  *
+    ep   3/100 loss     236.39 | val MSE 1.7823 | val RMSE+ 1.4594 MAE+ 1.0896 SCC 0.3735  *
+    ep   8/100 loss     210.07 | val MSE 1.7664 | val RMSE+ 1.2709 MAE+ 0.9099 SCC 0.4279  *
+    ep   9/100 loss     207.11 | val MSE 1.7087 | val RMSE+ 1.4275 MAE+ 1.0498 SCC 0.4166  *
+    ep  10/100 loss     211.19 | val MSE 1.9391 | val RMSE+ 1.2141 MAE+ 0.8846 SCC 0.4047
+    ep  13/100 loss     196.99 | val MSE 1.6946 | val RMSE+ 1.3158 MAE+ 0.9508 SCC 0.4035  *
+    ep  20/100 loss     171.82 | val MSE 1.6618 | val RMSE+ 1.3234 MAE+ 0.9389 SCC 0.4420  *
+    ep  30/100 loss     117.52 | val MSE 1.8056 | val RMSE+ 1.4314 MAE+ 0.9724 SCC 0.4731
+    ep  40/100 loss      77.30 | val MSE 1.8821 | val RMSE+ 1.4820 MAE+ 0.9868 SCC 0.4743
+    dung som o epoch 45 (tot nhat: epoch 20)
+  [catrans] fold 4: dung epoch 20 (loss = 1.6618)
+  [catrans] fold 4 TEST: RMSE 1.3322 | MAE 0.9455 | SCC 0.4510 | Overlap@10%(bai) 0.3837
+
+==============================================================================
+TONG HOP CATRANS — 5 fold
+==============================================================================
+  RMSE                     1.3801 +/- 0.0590   tung fold: [1.3116, 1.4507, 1.382, 1.4242, 1.3322]
+  MAE                      0.9874 +/- 0.0569   tung fold: [0.9238, 1.0679, 0.9864, 1.0134, 0.9455]
+  SCC                      0.4373 +/- 0.0197   tung fold: [0.4477, 0.4033, 0.4471, 0.4376, 0.451]
+  Overlap@10% (cong thuc 20) 0.3910 +/- 0.0082   <- SO SANH DUOC voi Table 1 cua HSTrans (ho ghi 0.436)
+  Overlap@10% per-drug       0.2120              <- cach bai CATrans dang MO TA (khac bai HSTrans)
+  Prec@10% global (utils.py) 0.9567 +/- 0.0072   <- doc sat loi van cong thuc 20; tren tap 50/50 thi vo nghia
+  so thuoc dung cho per-drug: 644 (bo 106 thuoc co duoi 10 cap)
+
+Da ghi runs\catrans_20261110_195835/results.json
+        runs\catrans_20261110_195835/catrans_fold<k>_{labels,preds,drug_ids,se_ids}.npy
+
+Chay xong CA HAI model roi thi:  python compare.py

@@ -1,0 +1,134 @@
+==============================================================================
+HSTRANS_MASKED | 20261222_205834
+Kien truc: dung theo bai, cross_impl=none
+Ngoai cross-attention, moi thanh phan lay nguyen tu Net.py: Embeddings, Encoder_MultipleLayers, Conv2d(1,3,3), decoder 6912->512->64->32->1
+eval_dropout=off  share_cross_weights=False
+folds=5 seed=2 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=last select_metric=loss val_frac=0.0 patience=0
+device=cuda:0 | ket qua -> runs_mask_s2\hstrans_masked_20261222_205834
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+--- hstrans_masked | fold 0 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 0: nguong p95 = 3.0778 | 876/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [hstrans_masked] fold 0: 12,434,175 tham so
+==============================================================================
+HSTRANS_MASKED | 20261223_174045
+Kien truc: dung theo bai, cross_impl=none
+Ngoai cross-attention, moi thanh phan lay nguyen tu Net.py: Embeddings, Encoder_MultipleLayers, Conv2d(1,3,3), decoder 6912->512->64->32->1
+eval_dropout=off  share_cross_weights=False
+folds=5 seed=2 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=last select_metric=loss val_frac=0.0 patience=0
+device=cuda:0 | ket qua -> runs_mask_s2\hstrans_masked_20261222_205834
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+--- hstrans_masked | fold 0 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 0: dung lai file da co trong runs_mask_s2\sub_shared
+  [hstrans_masked] fold 0: 12,434,175 tham so
+    ep  10/100 loss     187.93
+    ep  20/100 loss     118.95
+    ep  30/100 loss      74.30
+    ep  40/100 loss      53.64
+    ep  50/100 loss      41.79
+    ep  60/100 loss      37.34
+    ep  70/100 loss      31.26
+    ep  80/100 loss      27.53
+    ep  90/100 loss      26.26
+    ep 100/100 loss      23.81
+  [hstrans_masked] fold 0: dung epoch cuoi
+  [hstrans_masked] fold 0 TEST: RMSE 1.5707 | MAE 1.0070 | SCC 0.4916 | Overlap@10%(bai) 0.4390
+
+--- hstrans_masked | fold 1 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 1: nguong p95 = 3.1052 | 887/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [hstrans_masked] fold 1: 12,434,175 tham so
+    ep  10/100 loss     198.48
+    ep  20/100 loss     136.41
+    ep  30/100 loss      85.78
+    ep  40/100 loss      58.46
+    ep  50/100 loss      45.41
+    ep  60/100 loss      38.24
+    ep  70/100 loss      32.76
+    ep  80/100 loss      29.40
+    ep  90/100 loss      27.92
+    ep 100/100 loss      23.70
+  [hstrans_masked] fold 1: dung epoch cuoi
+  [hstrans_masked] fold 1 TEST: RMSE 1.5069 | MAE 0.9592 | SCC 0.5097 | Overlap@10%(bai) 0.4214
+
+--- hstrans_masked | fold 2 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 2: nguong p95 = 3.0974 | 877/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [hstrans_masked] fold 2: 12,434,175 tham so
+    ep  10/100 loss     201.40
+    ep  20/100 loss     147.57
+    ep  30/100 loss      92.32
+    ep  40/100 loss      63.12
+    ep  50/100 loss      47.46
+    ep  60/100 loss      40.10
+    ep  70/100 loss      31.93
+    ep  80/100 loss      28.90
+    ep  90/100 loss      26.98
+    ep 100/100 loss      23.40
+  [hstrans_masked] fold 2: dung epoch cuoi
+  [hstrans_masked] fold 2 TEST: RMSE 1.5259 | MAE 0.9853 | SCC 0.4867 | Overlap@10%(bai) 0.4214
+
+--- hstrans_masked | fold 3 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 3: nguong p95 = 3.1001 | 878/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [hstrans_masked] fold 3: 12,434,175 tham so
+    ep  10/100 loss     199.30
+    ep  20/100 loss     144.40
+    ep  30/100 loss      89.12
+    ep  40/100 loss      61.23
+    ep  50/100 loss      48.49
+    ep  60/100 loss      39.10
+    ep  70/100 loss      33.07
+    ep  80/100 loss      28.56
+    ep  90/100 loss      27.62
+    ep 100/100 loss      25.36
+  [hstrans_masked] fold 3: dung epoch cuoi
+  [hstrans_masked] fold 3 TEST: RMSE 1.5022 | MAE 0.9635 | SCC 0.5179 | Overlap@10%(bai) 0.4134
+
+--- hstrans_masked | fold 4 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 4: nguong p95 = 3.0962 | 882/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [hstrans_masked] fold 4: 12,434,175 tham so
+    ep  10/100 loss     195.02
+    ep  20/100 loss     134.73
+    ep  30/100 loss      84.50
+    ep  40/100 loss      57.20
+    ep  50/100 loss      45.07
+    ep  60/100 loss      36.67
+    ep  70/100 loss      30.83
+    ep  80/100 loss      29.09
+    ep  90/100 loss      24.20
+    ep 100/100 loss      23.81
+  [hstrans_masked] fold 4: dung epoch cuoi
+  [hstrans_masked] fold 4 TEST: RMSE 1.4527 | MAE 0.9262 | SCC 0.5325 | Overlap@10%(bai) 0.4147
+
+==============================================================================
+TONG HOP HSTRANS_MASKED — 5 fold
+==============================================================================
+  RMSE                     1.5117 +/- 0.0427   tung fold: [1.5707, 1.5069, 1.5259, 1.5022, 1.4527]
+  MAE                      0.9682 +/- 0.0303   tung fold: [1.007, 0.9592, 0.9853, 0.9635, 0.9262]
+  SCC                      0.5077 +/- 0.0188   tung fold: [0.4916, 0.5097, 0.4867, 0.5179, 0.5325]
+  Overlap@10% (cong thuc 20) 0.4220 +/- 0.0102   <- SO SANH DUOC voi Table 1 cua HSTrans (ho ghi 0.436)
+  Overlap@10% per-drug       0.2223              <- cach bai CATrans dang MO TA (khac bai HSTrans)
+  Prec@10% global (utils.py) 0.9073 +/- 0.0081   <- doc sat loi van cong thuc 20; tren tap 50/50 thi vo nghia
+  so thuoc dung cho per-drug: 644 (bo 106 thuoc co duoi 10 cap)
+
+Da ghi runs_mask_s2\hstrans_masked_20261222_205834/results.json
+        runs_mask_s2\hstrans_masked_20261222_205834/hstrans_masked_fold<k>_{labels,preds,drug_ids,se_ids}.npy
+
+Chay xong CA HAI model roi thi:  python compare.py

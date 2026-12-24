@@ -1,0 +1,148 @@
+==============================================================================
+HSTRANS | 20261206_202057
+Kien truc: Net.py -> class Trans, KHONG sua mot dong nao
+eval_dropout=off   (da sua, eval tat dropout)
+folds=5 seed=2 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=last select_metric=loss val_frac=0.0 patience=0
+device=cuda:0 | ket qua -> runs_s2_leaky\hstrans_LEAKY_20261206_202057
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! CHE DO TAI HIEN RO RI — identify_sub chay tren TOAN BO du lieu,
+!! dung nhu main-goc.py dong 412. Nhan cua cap test THAM GIA vao
+!! viec chon substructure. So lieu ra KHONG duoc dua vao bai nhu
+!! ket qua chinh — chi dung de do muc lac quan.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  [identify_sub] fold all: nguong p95 = 3.1802 | 898/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+
+--- hstrans | fold 0 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 0: dung bo TOAN CUC (che do ro ri)
+  [hstrans] fold 0: 12,534,175 tham so
+==============================================================================
+HSTRANS | 20261206_224715
+Kien truc: Net.py -> class Trans, KHONG sua mot dong nao
+eval_dropout=off   (da sua, eval tat dropout)
+folds=5 seed=2 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=last select_metric=loss val_frac=0.0 patience=0
+device=cuda:0 | ket qua -> runs_s2_leaky\hstrans_LEAKY_20261206_202057
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! CHE DO TAI HIEN RO RI — identify_sub chay tren TOAN BO du lieu,
+!! dung nhu main-goc.py dong 412. Nhan cua cap test THAM GIA vao
+!! viec chon substructure. So lieu ra KHONG duoc dua vao bai nhu
+!! ket qua chinh — chi dung de do muc lac quan.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  [identify_sub] dung lai file trong runs_s2_leaky\sub_LEAKY
+
+--- hstrans | fold 0 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 0: dung bo TOAN CUC (che do ro ri)
+  [hstrans] fold 0: 12,534,175 tham so
+    ep  10/100 loss     191.42
+    ep  20/100 loss     121.85
+    ep  30/100 loss      71.50
+    ep  40/100 loss      51.73
+    ep  50/100 loss      40.75
+    ep  60/100 loss      35.08
+    ep  70/100 loss      29.52
+    ep  80/100 loss      25.88
+    ep  90/100 loss      23.91
+    ep 100/100 loss      21.27
+  [hstrans] fold 0: dung epoch cuoi
+  [hstrans] fold 0 TEST: RMSE 1.2905 | MAE 0.7925 | SCC 0.5864 | Overlap@10%(bai) 0.4464
+
+--- hstrans | fold 1 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 1: dung bo TOAN CUC (che do ro ri)
+  [hstrans] fold 1: 12,534,175 tham so
+    ep  10/100 loss     183.83
+    ep  20/100 loss     108.55
+    ep  30/100 loss      64.75
+    ep  40/100 loss      47.42
+    ep  50/100 loss      37.75
+    ep  60/100 loss      31.99
+    ep  70/100 loss      29.25
+    ep  80/100 loss      25.59
+    ep  90/100 loss      23.95
+    ep 100/100 loss      21.57
+  [hstrans] fold 1: dung epoch cuoi
+  [hstrans] fold 1 TEST: RMSE 1.3106 | MAE 0.8092 | SCC 0.5791 | Overlap@10%(bai) 0.4147
+
+--- hstrans | fold 2 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 2: dung bo TOAN CUC (che do ro ri)
+  [hstrans] fold 2: 12,534,175 tham so
+    ep  10/100 loss     192.44
+    ep  20/100 loss     122.95
+    ep  30/100 loss      75.44
+    ep  40/100 loss      52.75
+    ep  50/100 loss      40.95
+    ep  60/100 loss      34.01
+    ep  70/100 loss      29.81
+    ep  80/100 loss      27.01
+    ep  90/100 loss      24.61
+    ep 100/100 loss      22.18
+  [hstrans] fold 2: dung epoch cuoi
+  [hstrans] fold 2 TEST: RMSE 1.3938 | MAE 0.8733 | SCC 0.5464 | Overlap@10%(bai) 0.4181
+
+--- hstrans | fold 3 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 3: dung bo TOAN CUC (che do ro ri)
+  [hstrans] fold 3: 12,534,175 tham so
+    ep  10/100 loss     189.29
+    ep  20/100 loss     116.93
+    ep  30/100 loss      69.75
+    ep  40/100 loss      51.08
+    ep  50/100 loss      40.35
+    ep  60/100 loss      34.05
+    ep  70/100 loss      29.53
+    ep  80/100 loss      26.79
+    ep  90/100 loss      24.54
+    ep 100/100 loss      21.57
+  [hstrans] fold 3: dung epoch cuoi
+  [hstrans] fold 3 TEST: RMSE 1.3415 | MAE 0.8339 | SCC 0.5729 | Overlap@10%(bai) 0.4275
+
+--- hstrans | fold 4 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 4: dung bo TOAN CUC (che do ro ri)
+  [hstrans] fold 4: 12,534,175 tham so
+    ep  10/100 loss     189.24
+    ep  20/100 loss     114.44
+    ep  30/100 loss      67.32
+    ep  40/100 loss      48.36
+    ep  50/100 loss      39.17
+    ep  60/100 loss      32.64
+    ep  70/100 loss      28.22
+    ep  80/100 loss      25.93
+    ep  90/100 loss      23.95
+    ep 100/100 loss      21.68
+  [hstrans] fold 4: dung epoch cuoi
+  [hstrans] fold 4 TEST: RMSE 1.2665 | MAE 0.7927 | SCC 0.5830 | Overlap@10%(bai) 0.4309
+
+==============================================================================
+TONG HOP HSTRANS — 5 fold
+==============================================================================
+  RMSE                     1.3206 +/- 0.0493   tung fold: [1.2905, 1.3106, 1.3938, 1.3415, 1.2665]
+  MAE                      0.8203 +/- 0.0341   tung fold: [0.7925, 0.8092, 0.8733, 0.8339, 0.7927]
+  SCC                      0.5736 +/- 0.0160   tung fold: [0.5864, 0.5791, 0.5464, 0.5729, 0.583]
+  Overlap@10% (cong thuc 20) 0.4275 +/- 0.0125   <- SO SANH DUOC voi Table 1 cua HSTrans (ho ghi 0.436)
+  Overlap@10% per-drug       0.2461              <- cach bai CATrans dang MO TA (khac bai HSTrans)
+  Prec@10% global (utils.py) 0.9061 +/- 0.0088   <- doc sat loi van cong thuc 20; tren tap 50/50 thi vo nghia
+  so thuoc dung cho per-drug: 644 (bo 106 thuoc co duoi 10 cap)
+
+Da ghi runs_s2_leaky\hstrans_LEAKY_20261206_202057/results.json
+        runs_s2_leaky\hstrans_LEAKY_20261206_202057/hstrans_fold<k>_{labels,preds,drug_ids,se_ids}.npy
+
+Chay xong CA HAI model roi thi:  python compare.py

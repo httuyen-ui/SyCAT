@@ -1,0 +1,115 @@
+==============================================================================
+CATRANS | 20261117_084721
+Kien truc: dung theo bai, cross_impl=clean
+Ngoai cross-attention, moi thanh phan lay nguyen tu Net.py: Embeddings, Encoder_MultipleLayers, Conv2d(1,3,3), decoder 6912->512->64->32->1
+eval_dropout=off  share_cross_weights=False
+folds=5 seed=2 epochs=100 lr=0.0001 wd=0.01 batch=128 loss=sum
+select=last select_metric=loss val_frac=0.0 patience=0
+device=cuda:0 | ket qua -> runs_s2_catrans\catrans_20261117_084721
+==============================================================================
+
+Du lieu: 750 thuoc x 994 tac dung phu
+  cap co nhan           : 37,071
+  cap negative lay mau  : 37,071
+  tong tap can bang     : 74,142
+
+--- catrans | fold 0 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 0: nguong p95 = 3.0778 | 876/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [catrans] fold 0: 12,756,575 tham so
+    ep  10/100 loss     193.52
+    ep  20/100 loss     134.82
+    ep  30/100 loss      87.00
+    ep  40/100 loss      59.48
+    ep  50/100 loss      45.93
+    ep  60/100 loss      38.22
+    ep  70/100 loss      34.01
+    ep  80/100 loss      29.39
+    ep  90/100 loss      26.44
+    ep 100/100 loss      23.75
+  [catrans] fold 0: dung epoch cuoi
+  [catrans] fold 0 TEST: RMSE 1.5137 | MAE 0.9871 | SCC 0.5035 | Overlap@10%(bai) 0.4255
+
+--- catrans | fold 1 ---
+  train 59,313 | val 0 | test 14,829
+  [identify_sub] fold 1: nguong p95 = 3.1052 | 887/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [catrans] fold 1: 12,756,575 tham so
+    ep  10/100 loss     201.85
+    ep  20/100 loss     146.04
+    ep  30/100 loss      94.19
+    ep  40/100 loss      63.19
+    ep  50/100 loss      49.45
+    ep  60/100 loss      40.30
+    ep  70/100 loss      35.09
+    ep  80/100 loss      29.47
+    ep  90/100 loss      25.27
+    ep 100/100 loss      25.45
+  [catrans] fold 1: dung epoch cuoi
+  [catrans] fold 1 TEST: RMSE 1.4238 | MAE 0.8961 | SCC 0.5312 | Overlap@10%(bai) 0.4107
+
+--- catrans | fold 2 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 2: nguong p95 = 3.0974 | 877/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [catrans] fold 2: 12,756,575 tham so
+    ep  10/100 loss     202.80
+    ep  20/100 loss     153.49
+    ep  30/100 loss     101.05
+    ep  40/100 loss      66.94
+    ep  50/100 loss      49.73
+    ep  60/100 loss      40.07
+    ep  70/100 loss      33.24
+    ep  80/100 loss      30.10
+    ep  90/100 loss      26.03
+    ep 100/100 loss      23.94
+  [catrans] fold 2: dung epoch cuoi
+  [catrans] fold 2 TEST: RMSE 1.4102 | MAE 0.9087 | SCC 0.5188 | Overlap@10%(bai) 0.4032
+
+--- catrans | fold 3 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 3: nguong p95 = 3.1001 | 878/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [catrans] fold 3: 12,756,575 tham so
+    ep  10/100 loss     199.93
+    ep  20/100 loss     150.61
+    ep  30/100 loss      98.59
+    ep  40/100 loss      67.40
+    ep  50/100 loss      51.31
+    ep  60/100 loss      42.43
+    ep  70/100 loss      36.96
+    ep  80/100 loss      31.55
+    ep  90/100 loss      30.02
+    ep 100/100 loss      26.66
+  [catrans] fold 3: dung epoch cuoi
+  [catrans] fold 3 TEST: RMSE 1.4919 | MAE 0.9597 | SCC 0.5185 | Overlap@10%(bai) 0.3958
+
+--- catrans | fold 4 ---
+  train 59,314 | val 0 | test 14,828
+  [identify_sub] fold 4: nguong p95 = 3.0962 | 882/994 tac dung phu co duoi 50 substructure (phan con lai padding 0)
+  [catrans] fold 4: 12,756,575 tham so
+    ep  10/100 loss     196.17
+    ep  20/100 loss     139.03
+    ep  30/100 loss      88.41
+    ep  40/100 loss      61.55
+    ep  50/100 loss      47.33
+    ep  60/100 loss      38.10
+    ep  70/100 loss      33.52
+    ep  80/100 loss      29.66
+    ep  90/100 loss      27.28
+    ep 100/100 loss      23.45
+  [catrans] fold 4: dung epoch cuoi
+  [catrans] fold 4 TEST: RMSE 1.4069 | MAE 0.8980 | SCC 0.5284 | Overlap@10%(bai) 0.4140
+
+==============================================================================
+TONG HOP CATRANS — 5 fold
+==============================================================================
+  RMSE                     1.4493 +/- 0.0498   tung fold: [1.5137, 1.4238, 1.4102, 1.4919, 1.4069]
+  MAE                      0.9299 +/- 0.0412   tung fold: [0.9871, 0.8961, 0.9087, 0.9597, 0.898]
+  SCC                      0.5201 +/- 0.0109   tung fold: [0.5035, 0.5312, 0.5188, 0.5185, 0.5284]
+  Overlap@10% (cong thuc 20) 0.4098 +/- 0.0112   <- SO SANH DUOC voi Table 1 cua HSTrans (ho ghi 0.436)
+  Overlap@10% per-drug       0.2085              <- cach bai CATrans dang MO TA (khac bai HSTrans)
+  Prec@10% global (utils.py) 0.9063 +/- 0.0111   <- doc sat loi van cong thuc 20; tren tap 50/50 thi vo nghia
+  so thuoc dung cho per-drug: 644 (bo 106 thuoc co duoi 10 cap)
+
+Da ghi runs_s2_catrans\catrans_20261117_084721/results.json
+        runs_s2_catrans\catrans_20261117_084721/catrans_fold<k>_{labels,preds,drug_ids,se_ids}.npy
+
+Chay xong CA HAI model roi thi:  python compare.py
