@@ -35,8 +35,7 @@ never combine `--resume` with `--clean`.
 
 ## 2. Results
 
-`predictions/` holds ten runs, five SyCAT and five baseline: the per-pair
-predictions of every fold, the per-fold metrics and the recorded protocol.
+`predictions/` twelve runs: five SyCAT, five baseline, and two of the baseline with the padding-masking step of Section 2.4 added: the per-pair predictions of every fold, the per-fold metrics and the recorded protocol.
 `logs/` holds the training logs, `PREDICTION.md` the hypothesis and thresholds
 written before the leakage run completed, and `analysis/so_lieu_tat_ca.csv` the
 per-fold table every reported number comes from.
